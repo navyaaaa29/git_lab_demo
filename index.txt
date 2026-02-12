@@ -1,1 +1,2 @@
 version 1: basic app
+version 2: now with login feature
